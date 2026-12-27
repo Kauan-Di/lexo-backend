@@ -1,6 +1,6 @@
 # Lexo — Plataforma Jurídica em Microserviços
 
-![CI](https://github.com/KauanDiNubila/lexo-backend/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Kauan-Di/lexo-backend/actions/workflows/ci.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4-6DB33F)
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-2024.0-6DB33F)
